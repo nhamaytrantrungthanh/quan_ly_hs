@@ -1,0 +1,115 @@
+/* App.css */
+
+/* Mặc định cho chế độ sáng */
+body {
+  background: linear-gradient(45deg, #4b00ff, #00f7ff);
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 20px;
+}
+
+/* Tiêu đề */
+h1 {
+  text-align: center;
+  font-size: 3rem;
+  color: #fff;
+  text-shadow: 0 0 5px #00ff7f, 0 0 10px #00ffb3, 0 0 15px #00e6ff, 0 0 20px #00b7f7, 0 0 25px #00c3ff;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+  text-transform: uppercase;
+}
+
+/* Chế độ tối */
+.dark-mode {
+  background: #121212;
+  color: #eee;
+}
+
+.dark-mode .container {
+  background-color: #333;
+  color: #fff;
+}
+
+/* Tiêu đề chế độ tối */
+.dark-mode h1 {
+  color: #ddd;
+  text-shadow: 0 0 5px #00d0ff, 0 0 10px #00ffff, 0 0 15px #00ffd0;
+}
+
+/* Nút chuyển chế độ sáng/tối */
+.theme-toggle-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.theme-toggle-btn {
+  width: 60px;
+  height: 60px;
+  background: #00ff7f;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  position: relative;
+}
+
+.theme-toggle-btn:hover {
+  transform: scale(1.1);
+}
+
+.theme-toggle-btn:focus {
+  outline: none;
+}
+
+.theme-toggle-icon {
+  font-size: 24px;
+  color: #fff;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.theme-toggle-icon.sun {
+  content: url('https://img.icons8.com/ios-filled/50/ffffff/sun.png');
+}
+
+.theme-toggle-icon.moon {
+  content: url('https://img.icons8.com/ios-filled/50/ffffff/moon.png');
+}
+
+/* Các nút trong chế độ sáng */
+button {
+  background: linear-gradient(145deg, #00d9ff, #00fff2);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(145deg, #00fff7, #00d4ff);
+  transform: scale(1.05);
+}
+
+/* Các nút trong chế độ tối */
+/* Các nút trong chế độ tối */
+.dark-mode button {
+  background: linear-gradient(145deg, #00ffe1, #00eeff);
+  color: #fff; /* Đảm bảo có giá trị màu sắc cho text */
+}

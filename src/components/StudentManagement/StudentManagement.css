@@ -1,0 +1,151 @@
+/* Tạo hiệu ứng ánh sáng neon cho tiêu đề */
+h1 {
+  text-align: center;
+  font-size: 3rem;
+  color: #fff;
+  text-shadow: 0 0 5px #00ff80, 0 0 10px #00ffbf, 0 0 15px #00ff00, 0 0 20px #00e500, 0 0 25px #00b700;
+  margin-top: 50px;
+  animation: neonGlow 1.5s ease-in-out infinite alternate;
+}
+
+/* Animation hiệu ứng neon */
+@keyframes neonGlow {
+  0% {
+    text-shadow: 0 0 5px #ddff00, 0 0 10px #1eff00, 0 0 15px #aaff00, 0 0 20px #91ff00, 0 0 25px #40ff00;
+  }
+  100% {
+    text-shadow: 0 0 10px #ff00f7, 0 0 20px #ff00d4, 0 0 30px #ff00ff, 0 0 40px #ff00ff, 0 0 50px #ff00f7;
+  }
+}
+
+/* Tạo hiệu ứng cho nút button */
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(255, 0, 255, 0.5);
+}
+
+button:active {
+  transform: scale(1);
+  box-shadow: 0 3px 10px rgba(255, 0, 255, 0.3);
+}
+
+/* Hiệu ứng khi nhấn nút */
+button:focus {
+  outline: none;
+  animation: pulse 0.5s infinite alternate;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.1);
+  }
+}
+
+/* Tạo hiệu ứng cho các input */
+input {
+  background: #222;
+  border: 2px solid #ff00f7;
+  color: #fff;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  border-color: #00ffe1;
+  box-shadow: 0 0 5px rgba(0, 255, 225, 0.6);
+  outline: none;
+}
+
+/* Tạo hiệu ứng cho bảng sinh viên */
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background: linear-gradient(#2a2a2a, #4f4f4f);
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+  animation: fadeIn 1s ease-out;
+}
+
+table th, table td {
+  padding: 12px;
+  text-align: center;
+}
+
+table th {
+  background: #ff0080;
+  color: #fff;
+}
+
+table td {
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+}
+
+table tr:hover {
+  background: rgba(255, 0, 255, 0.2);
+  cursor: pointer;
+}
+
+/* Animation cho bảng */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Hiệu ứng cho row trong bảng */
+table tr:hover {
+  background-color: #00e1ff;
+  color: #fff;
+  transition: background-color 0.3s ease;
+}
+
+/* Hiệu ứng cho các nút trong bảng */
+td button {
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+td button:hover {
+  transform: scale(1.1);
+  background-color: #00ff7f;
+}
+
+/* Hiệu ứng cho phần tiêu đề của form */
+form label {
+  color: #8cff00;
+  text-shadow: 0 0 5px #ff00ff, 0 0 10px #ff00ff;
+}
+
+form button {
+  background: linear-gradient(45deg, #ff00f7, #ff007f);
+  border-radius: 8px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  background: linear-gradient(45deg, #00ff99, #00ffd9);
+  transform: scale(1.1);
+}
+
+/* Các phần tử khác */
+input, select {
+  background-color: #222;
+  color: #fff;
+}
+
+.dark-mode input, .dark-mode select {
+  background-color: #333;
+  color: #eee;
+  border-color: #00ffe1;
+}

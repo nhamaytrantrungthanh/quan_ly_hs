@@ -1,0 +1,28 @@
+/* Student.css */
+
+/* Tạo nền tối cho các dòng */
+tr {
+  background: #222;
+  transition: background-color 0.3s ease;
+}
+
+/* Hiệu ứng hover cho dòng sinh viên */
+tr:hover {
+  background: rgba(255, 0, 102, 0.1);
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+  color: #fff;
+}
+
+/* Hiệu ứng nút trong mỗi dòng */
+td button {
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+td button:hover {
+  transform: scale(1.1);
+  background-color: #00fff2;
+}
